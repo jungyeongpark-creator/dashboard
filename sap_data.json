@@ -1,14 +1,14 @@
 {
-  "collected_at": "2026-11-30 10:01",
-  "deployed_at": "2026-11-30 10:01",
+  "collected_at": "2026-12-07 09:40",
+  "deployed_at": "2026-12-07 09:40",
   "data_age_hours": 0.0,
   "kpi": {
     "total": 88,
     "approved": 85,
     "approval_rate": 96.6,
     "total_amount": 254635420,
-    "pending_receipt": 4,
-    "ontime_rate": 82.7
+    "pending_receipt": 3,
+    "ontime_rate": 82.9
   },
   "status_counts": {
     "결재완료": 85,
@@ -36,11 +36,11 @@
       "qty": 1.0,
       "unit": "식 ",
       "delivery_date": "2026-11-30",
-      "receipt_date": null,
+      "receipt_date": "2026-11-30",
       "vendor": "하나통신",
       "po_no": "PO26110734",
       "amount": 6570000.0,
-      "delivery_status": "미입고",
+      "delivery_status": "정시입고",
       "delay_days": null
     },
     {
