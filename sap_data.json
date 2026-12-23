@@ -1,14 +1,14 @@
 {
-  "collected_at": "2026-12-22 09:13",
-  "deployed_at": "2026-12-22 09:13",
+  "collected_at": "2026-12-23 09:00",
+  "deployed_at": "2026-12-23 09:00",
   "data_age_hours": 0.0,
   "kpi": {
     "total": 93,
     "approved": 90,
     "approval_rate": 96.8,
     "total_amount": 254635420,
-    "pending_receipt": 3,
-    "ontime_rate": 82.9
+    "pending_receipt": 2,
+    "ontime_rate": 83.1
   },
   "status_counts": {
     "결재완료": 90,
@@ -642,7 +642,7 @@
       "vendor": "삼보테크놀로지",
       "po_no": "PO26090013",
       "amount": 23000000.0,
-      "delivery_status": "미입고",
+      "delivery_status": "정시입고",
       "delay_days": null
     },
     {
